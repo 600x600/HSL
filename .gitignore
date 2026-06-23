@@ -1,0 +1,17 @@
+#sensitive configs
+.env
+
+#pycache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+#py virtual environments
+venv/
+.venv/
+env/
+
+#op. system files
+.DS_Store
+Thumbs.db
